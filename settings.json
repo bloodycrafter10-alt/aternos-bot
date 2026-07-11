@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "solocloud.host",
-    "port": 25565,
+    "ip": "survivalsmp556.aternos.me",
+    "port": 58891,
     "version": "1.20.1",
     "try-creative": false
   },
